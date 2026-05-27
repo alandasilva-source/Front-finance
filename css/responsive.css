@@ -1,0 +1,148 @@
+/* ===================== TABLET ===================== */
+@media (max-width: 1024px){
+
+    section{
+        padding: 6rem 3% 4rem;
+    }
+
+    /* Cards do panorama */
+    .inicio .caixa{
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .inicio .caixa div{
+        width: 280px;
+        height: 220px;
+    }
+
+    .inicio .caixa div h2{
+        font-size: 50px;
+    }
+
+    /* Cadastro */
+    #cadastro{
+        width: 100%;
+        height: auto;
+    }
+
+    .lin{
+        flex-wrap: wrap;
+        height: auto;
+        padding: 20px;
+    }
+
+    #cadastro .conjunto{
+        width: 45%;
+        height: auto;
+        padding: 10px;
+    }
+
+    #cadastro button{
+        width: 100%;
+        height: 60px;
+    }
+
+    /* Título */
+    .pontuacao h1{
+        width: auto;
+        font-size: 35px;
+        text-align: center;
+    }
+
+    /* Modal */
+    .modal{
+        width: 90%;
+        padding: 30px;
+    }
+
+    /* tabela */
+    #tabela{
+        overflow-x: auto;
+    }
+
+    table{
+        min-width: 800px;
+    }
+}
+
+
+/* ===================== CELULAR ===================== */
+@media (max-width: 768px){
+
+    #cabecalho{
+        height: 65px;
+    }
+
+    /* títulos */
+    .pontuacao h1{
+        font-size: 28px;
+        width: 100%;
+    }
+
+    /* Cards */
+    .inicio .caixa{
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .inicio .caixa div{
+        width: 90%;
+        max-width: 350px;
+        height: 180px;
+    }
+
+    .caixa p{
+        font-size: 24px;
+    }
+
+    .inicio .caixa div h2{
+        font-size: 45px;
+    }
+
+    /* Cadastro */
+    .lin{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #cadastro .conjunto{
+        width: 100%;
+    }
+
+    #cadastro .conjunto input{
+        width: 100%;
+    }
+
+    #cadastro button{
+        width: 100%;
+        height: 50px;
+    }
+
+    /* Modal */
+    .modal{
+        width: 95%;
+        padding: 20px;
+    }
+
+    .modal input{
+        width: 100%;
+    }
+
+    /* tabela */
+    #tabela{
+        width:100%;
+        overflow-x:auto;
+    }
+
+    tabela{
+        min-width:700px;
+    }
+
+    /* Footer */
+    .footer{
+        height:auto;
+        padding:20px;
+    }
+}

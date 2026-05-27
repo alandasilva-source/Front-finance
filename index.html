@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./image/icon-ball.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <title>finance</title>
+</head>
+<body>
+    
+    <section class="inicio">
+        <header id="cabecalho">
+            <h1>Finance</h1>
+        </header>
+
+        <div class="pontuacao">
+            <h1>Panorama Geral</h1>
+        </div>
+
+        <div class="caixa">
+            <div class="Gol" id="Gol">
+                <p>Gastos</p>
+                <h2 id="valor-gasto">0</h2>
+            </div>
+            <div class="Assis" id="Assis">
+                <p>Ganhos</p>
+                <h2 id="valor-ganhos">0</h2>
+            </div>
+            <div class="jogos" id="jogos">
+                <p>Saldo</p>
+                <h2 id="valor-saldo">0</h2>
+            </div>
+        </div>
+        
+    </section>
+
+    <section class="secao two">
+
+        <div class="pontuacao line">
+            <h1>Cadastro</h1>
+        </div>
+
+        <div id="cadastro">
+            <div class="lin">
+                <div class="conjunto">
+                    <label for="input-data">Data</label>
+                    <input type="text" id="input-data" placeholder="00/00/0000">
+                </div>
+                <div class="conjunto">
+                    <label for="input-Titulo">Titulo</label>
+                    <input type="text" id="input-Titulo" placeholder="Titulo">
+                </div>
+                <div class="conjunto">
+                    <label for="input-Valor">Valor</label>
+                    <input type="number" id="input-Valor" placeholder="111,00">
+                </div>
+                <div class="conjunto">
+                    <label for="input-tipoGasto">Tipo Gasto</label>
+                    <input type="text" id="input-tipoGasto" placeholder="Tipo de Gasto" maxlength="6">
+                </div>
+                <div class="conjunto">
+                    <button id="entrada">Salvar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="secao three">
+
+        <div class="pontuacao line">
+            <h1>Time Line</h1>
+        </div>
+
+        <div id="tabela">
+            <table id="tabela-score">    
+            <thead>
+                    <tr>
+                        <th class="cabecalho-cor">Data</th>
+                        <th class="cabecalho-cor">Titulo</th>
+                        <th class="cabecalho-cor">Valor</th>
+                        <th class="cabecalho-cor">Tipo Gasto</th>
+                        <th class="pacth cabecalho-cor"></th>
+                        <th class="pacth cabecalho-cor"></th>
+                    </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th>Data</th>
+                    <th>Titulo</th>
+                    <th>Valor</th>
+                    <th>Tipo Gasto</th>
+                    <th><button>Excluir</button></th>
+                    <th><button>Atualizar</button></th>
+                </tr>
+            </tbody>    
+            </table>
+        </div>
+
+            <div class="janela-atualizar" id="janela-atualizar">
+                <div class="modal">
+                    <label for="input-data">Nova data:</label>
+                    <input type="text" id="input-data-atualizado" placeholder="00/00/0000">
+                    <label for="input-Titulo">Titulo atualizado:</label>
+                    <input type="text" id="input-Titulo-atualizado" placeholder="Titulo">
+                    <label for="input-Valor">Valor atualizado:</label>
+                    <input type="number" id="input-Valor-atualizado" placeholder="111,00">
+                    <label for="input-tipoGasto">Tipo Gasto atualizado:</label>
+                    <input type="text" id="input-tipoGasto-atualizado" placeholder="Tipo de Gasto" maxlength="6">
+                    <button class="sair" id="sair">X</button>
+                    <button class="concluir" id="concluir">concluir</button>
+                </div>
+            </div>
+    </section>
+
+    <footer class="footer">
+        <p class="copyright">
+            &copy Alan Da Silva 
+        </p>
+    </footer>
+    
+    <script type="module" src="./js/script.js"></script>
+</body>
+</html>
